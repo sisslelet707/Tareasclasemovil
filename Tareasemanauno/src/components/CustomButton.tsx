@@ -30,5 +30,3 @@ const getstyles = (variant: "primary" | "secondary" | "tertiary") =>
         fontWeight: 'bold',
     }
 });
-
-  
