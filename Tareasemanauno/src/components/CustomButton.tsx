@@ -19,13 +19,15 @@ export default function CustomButton({title, onPress, variant='primary'}: Custom
 const getstyles = (variant: "primary" | "secondary" | "tertiary") => 
     StyleSheet.create({
     button: {
-        backgroundColor: variant === 'primary' ? 'navy' : variant === 'secondary' ? 'lightblue'  : variant === 'tertiary' ? 'black' : 'gray',
+        backgroundColor: variant === 'primary' ? '#e91e63' : variant === 'secondary' ? 'lightblue'  : variant === 'tertiary' ? 'black' : 'gray',
         borderRadius: 5,
         width: 150,
+        paddingVertical: 10,
+        alignItems: 'center',
     },
     buttonTitle: {
         color: variant === 'primary' ? 'white' : variant === 'secondary' ? 'black'  : variant === 'tertiary' ? 'white' : 'black',
-
+        fontWeight: 'bold',
     }
 });
 

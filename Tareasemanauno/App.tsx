@@ -9,7 +9,7 @@ export default function App() {
   const [text, setText] = useState('');
 
   return (
-    <View style={styles.container}>
+    <View style={styles.container}> 
       <Text style={styles.title}>Hello World!</Text>
       
       {/* Se cambió type="default" a type="email" */}
@@ -27,6 +27,7 @@ export default function App() {
         type="password" 
       />
       
+      {/* donde aparece el texto ingresado en el input, se mostrará en la pantalla */}
       <Text style={styles.previewText}>
         El correo ingresado es: <Text style={styles.bold}>{email}</Text>
       </Text>
