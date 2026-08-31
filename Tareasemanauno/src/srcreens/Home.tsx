@@ -1,7 +1,7 @@
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
 import React from "react";
 import {View, Text } from 'react-native'; 
-import { RootStackParamList } from "./StackNavigator";
+import { RootStackParamList } from "../Navigation/StackNavigator";
 
 type HomeProps = NativeStackScreenProps<RootStackParamList, 'HomeScreen'>;
 

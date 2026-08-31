@@ -1,6 +1,6 @@
 import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
-import StackNavigator from './src/srcreens/StackNavigator';
+import StackNavigator from './src/Navigation/StackNavigator';
 
 export default function App() {
   return (

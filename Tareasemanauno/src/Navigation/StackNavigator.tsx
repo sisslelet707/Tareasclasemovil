@@ -1,11 +1,11 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import RegisterScreen from './Register';
-import HomeScreen from './Home';
-import LoginScreen from './Login';
-import Login from './Login';
-import Register from './Register';
-import Home from './Home';
+import RegisterScreen from '../srcreens/Register';
+import HomeScreen from '../srcreens/Home';
+import LoginScreen from '../srcreens/Login';
+import Login from '../srcreens/Login';
+import Register from '../srcreens/Register';
+import Home from '../srcreens/Home';
 
 //1. Declarar el tipado de las pantallas con sus parámetros
 export type RootStackParamList = {
