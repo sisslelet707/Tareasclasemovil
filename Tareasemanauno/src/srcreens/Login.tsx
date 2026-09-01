@@ -42,9 +42,9 @@ export default function Login({navigation} : any) {
         
               <CustomButton 
                 title="Iniciar secion" 
-                onPress={() => console.log("1")} 
+                onPress={handleLogin}
               />
-              
+              r
             </View>
        
     );
