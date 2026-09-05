@@ -9,7 +9,8 @@ export default function Login({navigation} : any) {
     const [text, setText] = useState('');
 
     const handleLogin = () => {
-      navigation.navigate('HomeScreen', {email});
+      //navegacion a un tab dentro del componenete tabs navigator registrado en el stack navigator, pasando parametros a la pantalla HomeTab
+      navigation.navigate('UserTabs', {screen:'HomeTab', params: {email}});
 
     }
 
@@ -44,7 +45,7 @@ export default function Login({navigation} : any) {
                 title="Iniciar secion" 
                 onPress={handleLogin}
               />
-              r
+              
             </View>
        
     );
