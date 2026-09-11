@@ -15,38 +15,25 @@ export default function Login({navigation} : any) {
     }
 
     return (
-         <View style={styles.container}> 
-              <Text style={styles.title}>Hello World!</Text>
-              
-              {/* Se cambió type="default" a type="email" */}
-              <CustomInput 
-                onChangeText={setEmail} 
-                value={email} 
-                placeholder="Ingresa tu correo" 
-                type="email" 
-              />
-              
-              <CustomInput 
-                onChangeText={setText} 
-                value={text} 
-                placeholder="Ingresa tu contraseña"
-                type="password" 
-              />
-              
-              {/* donde aparece el texto ingresado en el input, se mostrará en la pantalla */}
-              <Text style={styles.previewText}>
-                El correo ingresado es: <Text style={styles.bold}>{email}</Text>
-              </Text>
-              <Text style={styles.previewText}>
-                La contraseña ingresada es: <Text style={styles.bold}>{text}</Text>
-              </Text>
-        
-              <CustomButton 
-                title="Iniciar secion" 
-                onPress={handleLogin}
-              />
-              
-            </View>
+        <View style={styles.container}>
+      <Text>Open up App.tsx to start working on your app!</Text>
+      <CustomInput
+        onChangeText={setEmail}
+        value={email}
+        placeholder={"Ingresa tu email"}
+        type="email"
+      />
+      <CustomInput
+        onChangeText={setEmail}
+        value={email}
+        placeholder={"Ingresa tu contraseña"}
+        type="password"
+      />
+      <CustomButton
+        title="Iniciar Sesion"
+        onPress={handleLogin}
+      />
+    </View>
        
     );
 }
